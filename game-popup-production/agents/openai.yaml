@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏弹窗全流程制作"
+  short_description: "制作游戏拍脸弹窗，从静态定稿、分层切图到物件动效与引擎交付"
+  default_prompt: "用 $game-popup-production 把角色素材做成游戏大厅可关闭、可跳转的活动弹窗。"
